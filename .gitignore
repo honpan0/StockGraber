@@ -10,29 +10,51 @@ venv/
 env/
 ENV/
 
+# --- Python packaging / test caches ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
 # --- PyInstaller build output ---
 build/
 dist/
+*.spec
 *.manifest
 
-# --- Local data / cache (user-specific, regenerated at runtime) ---
+# --- Local data / cache ---
 stockgraber.db
+*.db
 *.db-journal
 *.db-wal
+*.db-shm
 
-# --- Design bundle (large generated export from claude.ai/design) ---
-StockGraber.dc.html
+# --- Environment variables / secrets ---
+.env
+.env.*
+!.env.example
 
 # --- Logs / temp ---
 *.log
+*.tmp
+*.temp
 _smoke_*.py
 
 # --- Editors / OS ---
 .vscode/
 .idea/
 *.swp
+*.swo
 .DS_Store
 Thumbs.db
+desktop.ini
 
 # --- Claude Code local settings ---
 .claude/settings.local.json
+
+# --- Optional generated design export ---
+StockGraber.dc.html
+
+# --- Generated design export ---
+StockGraber.dc.html
